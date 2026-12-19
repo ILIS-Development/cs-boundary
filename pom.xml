@@ -11,7 +11,6 @@
     <packaging>pom</packaging>
     <name>Boundary CS POM</name>
     <properties>
-        <endorsed.dir>${project.build.directory}/endorsed</endorsed.dir>
     </properties>
   <modules>
     <module>web</module>
