@@ -27,7 +27,7 @@ public class ErrorPageBean extends AbstractBackingBean {
         Map requestMap = getExtContext().getRequestMap();
 
         // Fetch the exception
-        Throwable t = (Throwable) requestMap.get("javax.servlet.error.exception");
+        Throwable t = (Throwable) requestMap.get("jakarta.servlet.error.exception");
         LogUtility.log("Unexpected error occured", (Exception)t);
         
         if (FaultUtility.hasCause(t, OTWebException.class)) {
